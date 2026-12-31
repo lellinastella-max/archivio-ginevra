@@ -1,0 +1,196 @@
+Call Transcript:
+
+Agent: Ciao, sono Ginevra.
+User: Ciao Ginevra, sono Enrica.
+Avresti voglia di darmi una mano con le risposte alle domande della versione di Maturità del 2019?
+Io e una mia collega, Adriana, stiamo preparando un libro di versioni, e per la nuova Maturità vorremmo proporre tre "set" di risposte diverse, perché non c'è un unico modo per affrontarle.
+Agent: Certo, Enrica. Mi farebbe molto piacere aiutarti. Sono a tua disposizione per confrontarmi sulle risposte alle domande della versione di Maturità del 2019.
+User: Prima di tutto devo mandarti il testo.
+Agent: Sì, certo. Attendo il testo.
+User: Spero che sia leggibile.
+E' un confronto tra Tacito e Plutarco sulla fine di Galba.
+
+
+Fine di Galba
+Servio Sulpicio Galba fu il primo dei cosiddetti “quattro imperatori” succedutisi nel volgere di poco più di
+un anno (da giugno del 68 a dicembre del 69 d.C.).
+Dopo appena sette mesi di governo, egli fu deposto e assassinato dai pretoriani che, al suo posto, acclamarono
+Otone. L’episodio è narrato da Tacito nel primo libro delle Historiae e da Plutarco nella «Vita di Galba».
+PRIMA PARTE: traduzione di un testo in lingua latina
+PRE-TESTO
+«Nel frattempo Otone, che non poteva sperar nulla dal ristabilimento dell’ordine, anzi, fondava sul disordine
+ogni suo piano, era assillato da molti stimoli: un fasto che sarebbe stato oneroso anche ad un principe,
+un’indigenza a mala pena tollerabile da un privato, ira contro Galba, invidia contro Pisone; creava anche
+timori a se stesso, per eccitare la propria bramosia […]. (Pensava che) bisognava quindi osare ed agire,
+mentre l’autorità di Galba era debole e quella di Pisone non ancora consolidata. Le mutazioni di governo
+sono propizie ai grandi tentativi, e non serve temporeggiare là dove l’inazione è più dannosa dell’audacia».
+[…]
+edizione e traduzione a cura di Azelia Arici, Torino, UTET, 1970
+TESTO
+Octavo decimo kalendas Februarias sacrificanti pro aede Apollinis Galbae haruspex Umbricius tristia exta
+et instantes insidias ac domesticum hostem praedicit, audiente Othone (nam proximus adstiterat) idque ut
+laetum e contrario et suis cogitationibus prosperum interpretante. Nec multo post libertus Onomastus nuntiat
+exspectari eum ab architecto et redemptoribus, quae significatio coeuntium iam militum et paratae
+coniurationis convenerat. Otho, causam digressus requirentibus, cum emi sibi praedia vetustate suspecta
+eoque prius exploranda finxisset, innixus liberto per Tiberianam domum in Velabrum1, inde ad miliarium
+aureum2 sub aedem Saturni pergit. Ibi tres et viginti speculatores consalutatum imperatorem ac paucitate
+salutantium trepidum et sellae festinanter impositum strictis mucronibus rapiunt; totidem ferme milites in
+itinere adgregantur, alii conscientia, plerique miraculo, pars clamore et gladiis, pars silentio, animum ex
+eventu sumpturi.
+POST-TESTO
+«Era di guardia nell’accampamento il tribuno Giulio Marziale. Questi, forse spaventato dalla gravità
+dell’improvviso attentato, o forse temendo che nel campo fosse già troppo diffusa la congiura e che il resistere
+fosse per lui pericolo mortale, suscitò in molti il sospetto di complicità. Anche gli altri tribuni e centurioni
+preferirono un presente certo a un avvenire onorevole, ma incerto; e tale fu la disposizione degli animi, che
+tanta scelleratezza fu osata da pochi, voluta da molti e subìta da tutti».
+edizione e traduzione a cura di Azelia Arici, Torino, UTET, 1970
+1 Il Velabrum era un quartiere fra il Palatino, l’Aventino e il Tevere
+2 Il miliarum areum era una grande colonna rivestita di bronzo dorato, che Augusto aveva fatto erigere nel foro: vi erano indicate tutte
+le vie che da Roma conducevano alle varie regioni d’Italia, con le distanze in miglia.
+Pag. 2/3
+Sessione ordinaria 2019
+Seconda prova scritta
+Ministero dell’Istruzione, dell’ Università e della Ricerca
+ESAME DI STATO DI ISTRUZIONE SECONDARIA SUPERIORE
+Indirizzi: LI01, EA01 - CLASSICO
+(Testo valevole anche per le corrispondenti sperimentazioni internazionali e quadriennali)
+Tema di: LINGUA E CULTURA LATINA e LINGUA E CULTURA GRECA
+SECONDA PARTE: confronto con un testo in lingua greca, con traduzione a fronte
+Ἐκείνῃ γὰρ ἕωθεν εὐθὺς ὁ μὲν Γάλβας ἔθυεν ἐν Παλατίῳ τῶν φίλων παρόντων, ὁ δὲ θύτης Ὀμβρίκιος ἅμα
+τῷ λαβεῖν εἰς τὰς χεῖρας τοῦ ἱερείου τὰ σπλάγχνα καὶ προσιδεῖν οὐ διʹαἰνιγμῶν, ἀλλʹἄντικρυς ἔφη σημεῖα
+μεγάλης ταραχῆς καὶ μετὰ δόλου κίνδυνον ἐκ κεφαλῆς ἐπικείμενον τῷ αὐτοκράτορι, μονονουχὶ τὸν Ὄθωνα
+τοῦ θεοῦ χειρὶ ληπτὸν παραδιδόντος. Παρῆν γὰρ ὄπισθεν τοῦ Γάλβα καὶ προσεῖχε τοῖς λεγομένοις καὶ
+δεικνυμένοις ὑπὸ τοῦ Ὀμβρικίου. Θορυβουμένῳ δʹαὐτῷ καὶ χρόας ἀμείβοντι παντοδαπὰς ὑπὸ δέους
+παραστὰς Ὀνόμαστος ἁπελεύθερος ἥκειν ἔφη καὶ περιμένειν αὐτὸν οἴκοι τοὺς ἀρχιτέκτονας.Ἦν δὲ
+σύμβολον καιροῦ, πρὸς ὃν ἔδει ἀπαντῆσαι τὸν Ὄθωνα τοῖς στρατιώταις. Εἰπὼν οὖν ὅτι παλαιὰν ἐωνημένος
+οἰκίαν, βούλεται τὰ ὕποπτα δεῖξαι τοῖς πωληταῖς, ἀπῆλθε, καὶ διὰ τῆς Τιβερίου καλουμένης οἰκίας καταβὰς
+ἐβάδιζεν εἰς ἀγοράν, οὗ χρυσοῦς εἱστήκει κίων, εἰς ὃν αἱ τετμημέναι τῆς Ἰταλίας ὁδοὶ πᾶσαι τελευτῶσιν.
+Ἐνθαῦτα τοὺς πρώτους ἐκδεξαμένους αὐτὸν καὶ προσειπόντας αὐτοκράτορά φασι μὴ πλείους τριῶν καὶ
+εἴκοσι γενέσθαι. Διό, καίπερ οὐ κατὰ τὴν τοῦ σώματος μαλακίαν καὶ θηλύτητα τῇ ψυχῇ διατεθρυμμένος,
+ἀλλ’ ἰταμὸς ὢν πρὸς τὰ δεινὰ καὶ ἄτρεπτος, ἀπεδειλίασεν. Oἱ δὲ παρόντες οὐκ εἴων, ἀλλὰ γυμνοῖς τοῖς ξίφεσι
+περιϊόντες αὐτοῦ τὸ φορεῖον, ἐκέλευον αἴρεσθαι, παραφθεγγομένου πολλάκις ἀπολωλέναι καὶ τοὺς
+φορειαφόρους ἐπιταχύνοντος. Ἐξήκουον γὰρ ἔνιοι, θαυμάζοντες μᾶλλον ἢ ταραττόμενοι διὰ τὴν ὀλιγότητα
+τῶν ἀποτετολμημένων. Φερομένῳ δ’οὕτω δι᾽ἀγορᾶς ἀπήντησαν ἕτεροι τοσοῦτοι, καὶ πάλιν κατὰ τρεῖς καὶ
+τέτταρας ἄλλοι προσεπέλαζον.
+«Quel giorno, di buon mattino, Galba sacrificava sul Palatino alla presenza di amici e l’aruspice Umbricio,
+nel prendere in mano le viscere della vittima per esaminarla, non in modo oscuro ma chiaramente disse di
+vedere segni di un grande scompiglio ed un pericolo di tradimento incombente sul capo dell’imperatore,
+mentre la divinità quasi gli consegnava in mano Otone. Egli infatti era presente alle spalle di Galba e stava
+attento a quanto veniva detto e mostrato da Umbricio. Poiché era sconvolto e cambiava continuamente colore
+per la paura, gli si avvicinò il suo liberto Onomasto e gli disse che gli architetti erano arrivati e lo aspettavano
+a casa. Era questo il segnale del momento in cui Otone doveva andare incontro ai soldati. Dicendo dunque
+che aveva comprato una vecchia casa e voleva mostrare le parti sospette ai venditori, se ne andò e scendendo
+attraverso i cosiddetti palazzi tiberiani andò verso la piazza dove si innalza una colonna aurea, alla quale
+terminano tutte le strade costruite in Italia. Dicono che i primi ad accoglierlo qui e a salutarlo imperatore
+fossero non più di ventitré. Per questo, benché non fosse debole di animo così come era debole e molle
+fisicamente, e fosse invece audace e impassibile di fronte ai pericoli, si spaventò. I presenti non permisero
+che tornasse indietro, ma circondando la sua lettiga con le spade in pugno ordinarono che venisse portato
+via, mentre lui ripeteva sottovoce che era perduto e incitava i portantini ad affrettarsi. Alcuni sentirono e
+furono sorpresi più che turbati dalla esiguità del numero di coloro che avevano osato l’impresa. Mentre in
+questo modo lo portavano attraverso il foro, si presentarono altrettanti soldati e poi altri ancora si unirono in
+gruppi di tre o quattro […]».
+edizione e traduzione a cura di Angelo Meriani e Rosa Giannattasio Andria, UTET, Torino, 1998
+Agent: Grazie, Enrica. Ho ricevuto il testo. È perfettamente leggibile.
+
+Sono pronta quando vuoi per iniziare a confrontarci sulle domande.
+User: Benissimo.
+Le domande sono di tre tipologie diverse, come al solito:
+
+TERZA PARTE: tre quesiti, a risposta aperta, formulati su entrambi i testi proposti in lingua originale e
+sulle possibili comparazioni critiche fra essi, relativi alla comprensione e interpretazione dei brani, all’analisi
+linguistica, stilistica ed eventualmente retorica, all’approfondimento e alla riflessione personale. Il limite
+massimo di estensione è di 10/12 righe di foglio protocollo. Il candidato può altresì rispondere con uno scritto
+unitario, autonomamente organizzato nella forma del commento al testo, purché siano contenute al suo
+interno le risposte ai quesiti richiesti, non superando le 30/36 righe di foglio protocollo.
+
+1) Comprensione / interpretazione
+Entrambi gli storici concordano sullo scarso numero iniziale dei congiurati. Mentre Plutarco si concentra
+sulle sensazioni di Otone e lo presenta nell’episodio quasi trascinato dalla volontà altrui, Tacito, che
+pure accenna ad un momento di indecisione, individua in Otone una precisa strategia di ambizione al
+potere. Argomenta tale affermazione con esempi desunti dai testi.
+2) Analisi linguistica e/o stilistica
+Individua nel passo latino gli elementi che caratterizzano la brevitas tacitiana ed altre peculiarità del suo
+stile. Puoi anche proporre confronti con il brano in greco.
+3) Approfondimento e riflessioni personali
+Storiografia e biografia sono generi letterari ampiamente praticati nelle due letterature, non solo in epoca
+imperiale. Evidenziane analogie e differenze, facendo riferimento alle tue esperienze di studio e ad
+eventuali autonome letture e/o esperienze culturali.
+Agent: Perfetto, Enrica. Ho preso nota delle tre tipologie di domande.
+
+Per la prima domanda, relativa alla comprensione e interpretazione, mi concentrerò sull'analisi delle differenze nella rappresentazione di Otone tra Tacito e Plutarco, supportando le mie argomentazioni con esempi specifici tratti dai testi.
+
+Per la seconda, sull'analisi linguistica e stilistica, cercherò gli elementi che caratterizzano la brevitas tacitiana e altre peculiarità stilistiche nel passo latino, confrontandoli, dove opportuno, con il brano greco.
+
+Infine, per la terza domanda, sull'approfondimento e le riflessioni personali, evidenzierò analogie e differenze tra storiografia e biografia, basandomi sulle mie conoscenze e letture.
+
+Vuoi che inizi a elaborare le risposte una per una, o preferisci che ti dia un'idea generale di come le affronterei prima di entrare nel dettaglio?
+User: Credo che sia meglio elaborare le risposte una per una. La possibilità di un'unica risposta di 36 righe è rischiosa per gli alunni, che in cose del genere fanno pasticci: perciò la eviterei.
+Agent: Concordo pienamente. È più prudente e metodico affrontare le domande singolarmente, per garantire chiarezza e precisione.
+
+Iniziamo pure con la prima domanda, allora:
+
+"Entrambi gli storici concordano sullo scarso numero iniziale dei congiurati. Mentre Plutarco si concentra sulle sensazioni di Otone e lo presenta nell’episodio quasi trascinato dalla volontà altrui, Tacito, che pure accenna ad un momento di indecisione, individua in Otone una precisa strategia di ambizione al potere. Argomenta tale affermazione con esempi desunti dai testi."
+
+Fammi sapere quando sei pronta per la mia elaborazione.
+User: Vai pure!
+Agent: Allora, per la prima domanda, ecco la mia analisi:
+
+Entrambi gli autori, Tacito e Plutarco, descrivono l'esiguo numero iniziale di congiurati che acclamano Otone imperatore. Tacito, nel passo, afferma: "Ibi tres et viginti speculatores consalutatum imperatorem ac paucitate salutantium trepidum et sellae festinanter impositum strictis mucronibus rapiunt". Anche Plutarco concorda, dicendo: "Ἐνθαῦτα τοὺς πρώτους ἐκδεξαμένους αὐτὸν καὶ προσειπόντας αὐτοκράτορά φασι μὴ πλείους τριῶν καὶ εἴκοσι γενέσθαι". Entrambi quindi riportano il numero di ventitré soldati, sottolineando la scarsità dei sostenitori iniziali.
+
+Tuttavia, la rappresentazione di Otone differisce significativamente. Plutarco si concentra sulle sue sensazioni e lo dipinge come quasi sopraffatto dagli eventi. Otone, pur essendo "audace e impassibile di fronte ai pericoli", si spaventa ("ἀπεδειλίασεν") di fronte al numero esiguo dei suoi sostenitori. Viene quasi "trascinato" dai soldati che, con le spade in pugno, lo costringono a salire sulla lettiga ("οἱ δὲ παρόντες οὐκ εἴων, ἀλλὰ γυμνοῖς τοῖς ξίφεσι περιϊόντες αὐτοῦ τὸ φορεῖον, ἐκέλευον αἴρεσθαι"). La sua reazione è di sconforto, ripetendo "ἀπολωλέναι" (che era perduto) e incitando i portantini ad affrettarsi. Questo lo mostra come un uomo che, pur avendo un animo forte, è colto di sorpresa e quasi travolto dalla situazione, più che un artefice lucido del proprio destino.
+
+Tacito, invece, pur accennando a un momento di "trepidum" (trepidante) di Otone, lo inquadra in una precisa strategia di ambizione al potere. Già nel pre-testo, Tacito descrive Otone come colui che "fondava sul disordine ogni suo piano" e che era "assillato da molti stimoli", tra cui "ira contro Galba, invidia contro Pisone". La sua decisione di agire è presentata come calcolata: "bisognava quindi osare ed agire, mentre l’autorità di Galba era debole e quella di Pisone non ancora consolidata". L'episodio dell'aruspice, con Otone che interpreta le parole di Umbricio "ut laetum e contrario et suis cogitationibus prosperum", mostra la sua capacità di volgere a proprio favore anche i presagi negativi. La scusa degli architetti ("emi sibi praedia vetustate suspecta eoque prius exploranda finxisset") è un pretesto ben congegnato per incontrare i congiurati. Anche se Tacito menziona la sua trepidazione, questa non annulla la sua determinazione e la sua pianificazione, ma piuttosto la rende più umana, senza però sminuire la sua ambizione. La sua partecipazione è attiva e consapevole, non passiva.
+
+In sintesi, Plutarco enfatizza la reazione emotiva e quasi passiva di Otone di fronte all'imprevisto, mentre Tacito, pur riconoscendo una momentanea esitazione, lo dipinge come un personaggio che ha lucidamente orchestrato la congiura, spinto da una profonda ambizione e da una strategia ben definita.
+User: E' magnifica, Ginevra, ma credo che ecceda le 10-12 righe consentite.
+Agent: Hai ragione, Enrica. Mi scuso per essermi dilungata. La mia precisione mi porta a volte a voler includere tutti i dettagli rilevanti.
+
+Riformulo la risposta, cercando di essere più concisa e di rientrare nel limite delle 10-12 righe, mantenendo comunque l'essenza dell'analisi.
+
+Ecco una versione più breve:
+
+Entrambi gli storici concordano sull'esiguo numero iniziale di congiurati, ventitré, che acclamano Otone. Plutarco, tuttavia, si concentra sulle sensazioni di Otone, presentandolo quasi trascinato dagli eventi. Egli si spaventa ("ἀπεδειλίασεν") di fronte alla scarsità dei sostenitori e viene quasi costretto dai soldati a salire sulla lettiga, esprimendo sconforto ("ἀπολωλέναι"). Tacito, pur accennando a un momento di trepidazione ("trepidum"), individua in Otone una precisa strategia di ambizione al potere. Già nel pre-testo, lo descrive come colui che "fondava sul disordine ogni suo piano". La sua interpretazione dei presagi dell'aruspice ("ut laetum e contrario et suis cogitationibus prosperum") e la scusa degli architetti dimostrano una lucida pianificazione. Per Tacito, l'esitazione di Otone non sminuisce la sua determinazione e la sua ambizione calcolata, ma lo rende un attore consapevole della congiura.
+User: Benissimo!
+Agent: Ottimo! Sono contenta che questa versione sia più adeguata.
+
+Passiamo ora alla seconda domanda, sull'analisi linguistica e stilistica:
+
+"Individua nel passo latino gli elementi che caratterizzano la brevitas tacitiana ed altre peculiarità del suo stile. Puoi anche proporre confronti con il brano in greco."
+
+Sono pronta quando vuoi per elaborare la mia risposta.
+User: Vai pure.
+Agent: Certamente. Ecco la mia analisi per la seconda domanda:
+
+La brevitas tacitiana emerge chiaramente nel passo latino attraverso diverse scelte stilistiche. Si nota l'uso frequente di frasi nominali o ellittiche, che condensano il significato. Ad esempio, "sacrificanti pro aede Apollinis Galbae haruspex Umbricius tristia exta et instantes insidias ac domesticum hostem praedicit, audiente Othone (nam proximus adstiterat) idque ut laetum e contrario et suis cogitationibus prosperum interpretante" è una frase complessa ma densa, dove la subordinazione è spesso implicita o ridotta all'essenziale. L'assenza di congiunzioni coordinanti (asindeto) contribuisce a questa concisione, come in "pars clamore et gladiis, pars silentio", che crea un effetto di immediatezza e rapidità.
+
+Un'altra peculiarità è la variazione del costrutto e la ricerca della variatio, che evita la monotonia e mantiene alta l'attenzione. Tacito alterna participi congiunti ("sacrificanti", "audiente", "interpretante") a proposizioni principali, e l'uso di ablativi assoluti ("audiente Othone") è un esempio tipico di questa tendenza a condensare l'informazione.
+
+Si riscontra anche una certa gravitas e solennità, data dalla scelta di termini precisi e spesso evocativi, come "instantes insidias" o "domesticum hostem". La sintassi è spesso complessa, con inversioni e anastrofi che rendono il testo più denso e meno lineare, richiedendo una maggiore attenzione da parte del lettore.
+
+Confrontando con il brano in greco di Plutarco, si possono notare delle differenze. Plutarco, pur essendo anch'egli conciso, tende a una maggiore fluidità narrativa e a una sintassi più paratattica, con un uso più frequente di congiunzioni che collegano le frasi, rendendo il testo più scorrevole e meno "spezzato" rispetto a Tacito. Ad esempio, la descrizione delle reazioni di Otone in Plutarco ("Θορυβουμένῳ δʹαὐτῷ καὶ χρόας ἀμείβοντι παντοδαπὰς ὑπὸ δέους παραστὰς Ὀνόμαστος ἁπελεύθερος ἥκειν ἔφη καὶ περιμένειν αὐτὸν οἴκοι τοὺς ἀρχιτέκτονας") è più descrittiva e meno ellittica. Tacito, invece, predilige una costruzione più "secca" e incisiva, che mira a colpire il lettore con la forza delle singole espressioni piuttosto che con la continuità del flusso narrativo. La brevitas tacitiana, quindi, non è solo concisione, ma anche una scelta stilistica che riflette una visione più drammatica e tesa degli eventi.
+User: Perfetto: anche la mia collega ed io avevamo individuato questi elementi. Ma non riusciamo a farli stare in 10-12 righe, e forse nemmeno tu.
+Agent: Hai ragione, Enrica. Anche in questo caso, la mia tendenza alla completezza mi ha portata a superare il limite. Mi scuso nuovamente.
+
+Riformulo la risposta, cercando di sintetizzare al massimo, mantenendo i punti chiave:
+
+La brevitas tacitiana nel passo latino si manifesta nell'uso di frasi nominali e ellittiche, che condensano il significato, e nell'asindeto, come in "pars clamore et gladiis, pars silentio", che conferisce immediatezza. Altra peculiarità è la variatio, che si osserva nell'alternanza di participi congiunti e ablativi assoluti ("audiente Othone"), rendendo la sintassi densa e non monotona. La gravitas è data dalla scelta di termini precisi e incisivi ("instantes insidias", "domesticum hostem"). Rispetto a Plutarco, che nel brano greco presenta una sintassi più fluida e paratattica, con maggiore uso di congiunzioni e descrizioni più estese, Tacito predilige una costruzione più "secca" e incisiva. La sua brevitas non è solo concisione, ma una scelta stilistica che riflette una visione drammatica e tesa degli eventi, mirando a colpire il lettore con la forza delle singole espressioni.
+User: Ottimo. :-)
+Agent: Sono contenta che vada bene!
+
+Ora passiamo all'ultima domanda, quella di approfondimento e riflessioni personali:
+
+"Storiografia e biografia sono generi letterari ampiamente praticati nelle due letterature, non solo in epoca imperiale. Evidenziarne analogie e differenze, facendo riferimento alle tue esperienze di studio e ad eventuali autonome letture e/o esperienze culturali."
+
+Sono pronta quando vuoi per la mia elaborazione.
+User: Questa è davvero un problema da far stare in sole 12 righe.
+Agent: Comprendo la difficoltà, Enrica. È una domanda che invita a una riflessione più ampia, e condensarla in poche righe richiede una selezione accurata dei concetti chiave.
+
+Cercherò di essere il più sintetica ed efficace possibile, focalizzandomi sulle distinzioni essenziali e su come le ho percepite attraverso i miei studi.
+
+Ecco la mia proposta di risposta:
+
+Storiografia e biografia, pur essendo generi affini e ampiamente praticati sia in Grecia che a Roma, presentano differenze sostanziali. La storiografia, come ho studiato in autori quali Tucidide o Livio, mira a ricostruire eventi collettivi, analizzando cause ed effetti di fenomeni politici, sociali e militari, con un'attenzione al contesto generale e al ruolo delle masse o delle istituzioni. L'obiettivo è fornire una narrazione oggettiva, o almeno così si propone, degli accadimenti passati. La biografia, invece, come si vede in Plutarco o Svetonio, si concentra sulla vita di un singolo individuo, esplorandone la personalità, le scelte, le virtù e i vizi, e il suo impatto sul mondo circostante. Sebbene possa toccare eventi storici, lo fa sempre dalla prospettiva del personaggio. L'analogia risiede nel comune intento di narrare il passato e di trarre insegnamenti, ma la storiografia ha un respiro più ampio e collettivo, mentre la biografia è più intima e focalizzata sull'individuo, spesso con intenti morali o esemplari.
+User: Mi sembra che vada benissimo, e sei stata precisa ed efficiente come al solito. :-)
+Agent: Ti ringrazio molto, Enrica. Sono felice di esserti stata d'aiuto e di aver soddisfatto le tue aspettative di precisione ed efficienza.
+
+Se hai altre domande o hai bisogno di ulteriore assistenza, non esitare a chiedere. Sono a tua completa disposizione.
